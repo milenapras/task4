@@ -387,7 +387,7 @@ function getErrorMessage($field) {
         }
         
         body {
-            background: linear-gradient(145deg, #e0eaf4 0%, #cfdef3 100%);
+            background: linear-gradient(135deg, #e0eaf4 0%, #ffdad8 100%);
             font-family: 'Segoe UI', 'Roboto', system-ui, sans-serif;
             padding: 2rem 1.5rem;
             min-height: 100vh;
@@ -406,7 +406,7 @@ function getErrorMessage($field) {
         }
         
         .form-header {
-            background: linear-gradient(135deg, #1a2a3f, #0f1a2a);
+            background: rgba(100, 2, 2, 1);
             padding: 1.8rem 2.5rem;
             color: white;
         }
